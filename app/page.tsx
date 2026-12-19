@@ -328,7 +328,7 @@ export default function Home() {
           <p>
             Discover the future we're building at AiL Mobile Bank.
           </p>
-          <a href="mailto:info@ayanfe-innovation-labs.vercel.app" className="button button-gold">
+          <a href="mailto:ayanfeinnovationlabsinfo@gmail.com" className="button button-gold">
             Contact our team <ArrowIcon />
           </a>
           <span className="closing-decoration">AiL</span>
