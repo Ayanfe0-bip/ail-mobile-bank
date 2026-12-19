@@ -248,48 +248,44 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section lifestyle-section">
-        <div className="container lifestyle-grid">
-          <div className="lifestyle-visual">
-            <div className="photo-frame">
-              <div className="photo-placeholder">
-                <div className="placeholder-mark">AiL</div>
-                <div className="placeholder-phone">
-                  <div className="placeholder-screen">
-                    <span></span><span></span><span></span>
-                  </div>
-                </div>
-                <p>THE AiL MOBILE BANK EXPERIENCE</p>
-                <small>Promotional photography placement</small>
-              </div>
-            </div>
-            <div className="photo-caption">
-              <span className="gold-line"></span>
-              <span>Designed around real life.</span>
-            </div>
-          </div>
+      
+<section className="section lifestyle-section">
+  <div className="container lifestyle-grid">
+    <div className="lifestyle-visual">
+      <div className="photo-frame">
+        <img
+          src="/images/ail-woman-phone.jpg"
+          alt="Woman using her smartphone in a refined modern setting"
+          className="lifestyle-photo"
+        />
+      </div>
+      <div className="photo-caption">
+        <span className="gold-line"></span>
+        <span>Designed around real life.</span>
+      </div>
+    </div>
 
-          <div className="lifestyle-copy">
-            <div className="section-label">MADE FOR YOUR EVERYDAY</div>
-            <h2 className="section-title">
-              Your ambitions don't stop at your <span className="gold-text">wallet.</span>
-            </h2>
-            <p className="section-description">
-              Whether you're managing everyday payments, exploring new
-              opportunities or connecting with the wider world, your
-              financial tools should move with you.
-            </p>
-            <ul className="benefit-list">
-              <li><span><CheckIcon /></span> A connected digital experience</li>
-              <li><span><CheckIcon /></span> Simple, clear navigation</li>
-              <li><span><CheckIcon /></span> Designed with people in mind</li>
-            </ul>
-            <a href="#get-started" className="button button-primary">
-              Explore AiL <ArrowIcon />
-            </a>
-          </div>
-        </div>
-      </section>
+    <div className="lifestyle-copy">
+      <div className="section-label">MADE FOR YOUR EVERYDAY</div>
+      <h2 className="section-title">
+        Your ambitions don't stop at your <span className="gold-text">wallet.</span>
+      </h2>
+      <p className="section-description">
+        Whether you're managing everyday payments, exploring new
+        opportunities or connecting with the wider world, your
+        financial tools should move with you.
+      </p>
+      <ul className="benefit-list">
+        <li><span><CheckIcon /></span> A connected digital experience</li>
+        <li><span><CheckIcon /></span> Simple, clear navigation</li>
+        <li><span><CheckIcon /></span> Designed with people in mind</li>
+      </ul>
+      <a href="#get-started" className="button button-primary">
+        Explore AiL <ArrowIcon />
+      </a>
+    </div>
+  </div>
+</section>
 
       <section className="section security-section" id="security">
         <div className="container security-grid">
